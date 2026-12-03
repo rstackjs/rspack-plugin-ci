@@ -20,8 +20,8 @@ minimumReleaseAgeExclude:
   - typescript
 
 overrides:
-  '@rspack/cli': '2.3.4'
-  '@rspack/core': '2.3.4'
+  '@rspack/cli': '2.3.6'
+  '@rspack/core': '2.3.6'
 
 peerDependencyRules:
   allowAny:

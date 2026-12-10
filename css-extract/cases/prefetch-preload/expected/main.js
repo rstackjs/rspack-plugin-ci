@@ -156,16 +156,13 @@ script.src = url;
 
 	}
 	inProgress[url] = [done];
-	var onScriptComplete = function (prev, event) {
+	var onScriptComplete = (prev, event) => {
 		script.onerror = script.onload = null;
 		clearTimeout(timeout);
 		var doneFns = inProgress[url];
 		delete inProgress[url];
-		script.parentNode && script.parentNode.removeChild(script);
-		doneFns &&
-			doneFns.forEach(function (fn) {
-				return fn(event);
-			});
+		script.parentNode?.removeChild(script);
+		doneFns?.forEach((fn) => (fn(event)));
 		if (prev) return prev(event);
 	};
 	var timeout = setTimeout(

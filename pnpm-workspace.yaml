@@ -10,6 +10,7 @@ minimumReleaseAgeExclude:
   - '@rsbuild/*'
   - '@rslib/*'
   - '@rslint/*'
+  - '@rspack-canary/*'
   - '@rspack/*'
   - '@rspress/*'
   - '@rstackjs/*'
@@ -20,8 +21,8 @@ minimumReleaseAgeExclude:
   - typescript
 
 overrides:
-  '@rspack/cli': '2.3.6'
-  '@rspack/core': '2.3.6'
+  '@rspack/cli': 'npm:@rspack-canary/cli@2.3.8-canary-afd9ccae-20261209174440'
+  '@rspack/core': 'npm:@rspack-canary/core@2.3.8-canary-afd9ccae-20261209174440'
 
 peerDependencyRules:
   allowAny:

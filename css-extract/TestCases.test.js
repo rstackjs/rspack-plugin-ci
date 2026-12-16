@@ -446,7 +446,8 @@ describe('TestCases', () => {
 
               if (fs.existsSync(testFile)) {
                 const test = require(testFile);
-                test(outputDirectoryForCase, stats);
+                resolve(test(outputDirectoryForCase, stats));
+                return;
               }
 
               resolve();

@@ -15,6 +15,10 @@ export default {
 			}
 		]
 	},
+	optimization: {
+		// Keep the per-import CSS layout this fixture verifies.
+		splitChunks: { minSize: 10000 },
+	},
 	plugins: [
 		new CssExtractRspackPlugin({
 			filename: "[name].css"

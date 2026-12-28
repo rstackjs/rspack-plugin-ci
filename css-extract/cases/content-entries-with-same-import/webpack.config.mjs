@@ -16,6 +16,8 @@ export default {
 		filename: "[name].$[contenthash]$.js"
 	},
 	optimization: {
+		// Keep the per-import CSS layout this fixture verifies.
+		splitChunks: { minSize: 10000 },
 		chunkIds: "named"
 	},
 	plugins: [
